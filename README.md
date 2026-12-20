@@ -102,6 +102,7 @@ Kumpulan tools online yang dikurasi untuk membantu developer, kreator, marketer,
 - [Habitica](https://habitica.com) — Aplikasi pembentuk kebiasaan dengan elemen gamifikasi RPG.
 - [Toggl Track](https://toggl.com/track) — Pelacak waktu dengan analisis dan wawasan AI untuk freelancer.
 - [Standard Notes](https://standardnotes.com) — Aplikasi catatan dengan enkripsi end-to-end dan dukungan markdown.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Converters
 
